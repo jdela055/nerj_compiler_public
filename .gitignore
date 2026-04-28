@@ -1,0 +1,10 @@
+src/a.out
+src/lex.yy.c
+src/lexer.exe
+.old
+src/y.output
+src/y.tab.c
+src/y.tab.h
+src/parser
+src/parser.exe
+assign_function_call.txt

@@ -1,0 +1,19 @@
+func num main : {
+  #multi-declarations? NOPE
+  #num a , b , c; 
+  num a;
+  num b;
+  num c;
+  read(n);
+  if( n gte 100 ) then {
+    write ( n );
+  }
+  else {
+    m is n minus 1;
+    write ( m ) ;
+  }
+  c is m plus n;
+  write ( c ) ;
+
+  ret 0;
+}
